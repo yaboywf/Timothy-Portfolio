@@ -1,0 +1,34 @@
+declare const styles: {
+  readonly "discardButton": string;
+  readonly "editable": string;
+  readonly "editableLabel": string;
+  readonly "editorBody": string;
+  readonly "editorContainer": string;
+  readonly "editorContent": string;
+  readonly "editorEmpty": string;
+  readonly "editorError": string;
+  readonly "editorFooter": string;
+  readonly "editorHeader": string;
+  readonly "editorHint": string;
+  readonly "editorPanel": string;
+  readonly "editorSection": string;
+  readonly "filePreview": string;
+  readonly "formGroup": string;
+  readonly "imagePreview": string;
+  readonly "panelHeader": string;
+  readonly "panels": string;
+  readonly "previewPanel": string;
+  readonly "previewViewport": string;
+  readonly "saveButton": string;
+  readonly "saveError": string;
+  readonly "saveStatus": string;
+  readonly "secondaryButton": string;
+  readonly "selected": string;
+  readonly "toolbar": string;
+  readonly "toolbarActions": string;
+  readonly "toolbarButton": string;
+  readonly "toolbarTitle": string;
+  readonly "workspace": string;
+};
+export = styles;
+

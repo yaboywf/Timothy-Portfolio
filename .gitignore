@@ -23,7 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 
-.env
+.env.local
+.env.development
 stats.html
 /public/webfonts/brands.ttf
 /public/webfonts/regular.ttf
