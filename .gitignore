@@ -31,3 +31,4 @@ stats.html
 /public/webfonts/solid.ttf
 /scripts
 .neon
+drizzle/*

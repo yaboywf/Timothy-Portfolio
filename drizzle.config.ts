@@ -5,6 +5,6 @@ export default defineConfig({
     schema: "./src/tables/index.ts",
     out: "./drizzle",
     dbCredentials: {
-        url: process.env.DATABASE_URL!,
+        url: process.env.CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_TIMOTHY_DB!,
     },
 });
