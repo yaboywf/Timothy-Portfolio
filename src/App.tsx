@@ -3,6 +3,7 @@ import { Errored, Switch, Match } from "solid-js";
 import Admin from "@/app/admin/Admin";
 import Portfolio from "@/app/content/Portfolio";
 import Login from "@/app/login/Login";
+import Privacy from "@/app/privacy/privacy";
 import "@/styles/globals.css";
 import "@/styles/icons.min.css";
 
@@ -29,6 +30,10 @@ export default function App() {
             <Switch fallback={<h1>404 | Page Not Found</h1>}>
                 <Match when={pathname === "/"}>
                     <Portfolio />
+                </Match>
+
+                <Match when={pathname === "/privacy"}>
+                    <Privacy />
                 </Match>
 
                 <Match when={pathname === "/login"}>
