@@ -1,3 +1,4 @@
+import "@varlock/cloudflare-integration/init";
 import { login, callback, logout, getSession, redirect } from "@/lib/auth";
 import type { StartMiddleware } from "@solidjs/vite-plugin";
 

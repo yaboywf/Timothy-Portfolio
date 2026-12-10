@@ -5,7 +5,7 @@
     "type": "module",
     "scripts": {
         "dev": "VARLOCK_ENV=development varlock run -- vp dev",
-        "build": "VARLOCK_ENV=production varlock run -- vp build",
+        "build": "varlock run -- vp build",
         "lint": "vp lint",
         "typecheck": "tsc",
         "preview": "vp preview",
@@ -31,6 +31,7 @@
         "@tiptap/extension-text-style": "^3.35.2",
         "@tiptap/pm": "^3.35.2",
         "@tiptap/starter-kit": "^3.35.2",
+        "@varlock/cloudflare-integration": "^1.6.5",
         "@yaboywf/font-subsetter": "^1.2.1",
         "ajv": "^8.20.0",
         "drizzle-orm": "^0.45.4",
