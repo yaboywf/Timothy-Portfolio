@@ -3,7 +3,7 @@ import { Errored, Switch, Match } from "solid-js";
 import Admin from "@/app/admin/Admin";
 import Portfolio from "@/app/content/Portfolio";
 import Login from "@/app/login/Login";
-import Privacy from "@/app/privacy/privacy";
+import Privacy from "@/app/privacy/Privacy";
 import "@/styles/globals.css";
 import "@/styles/icons.min.css";
 
