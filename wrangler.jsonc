@@ -1,6 +1,7 @@
 {
     "$schema": "node_modules/wrangler/config-schema.json",
     "name": "timothy-portfolio",
+    "main": "./dist/server/server.js",
     "compatibility_date": "2026-12-09",
     "compatibility_flags": ["nodejs_compat"],
     "observability": {
