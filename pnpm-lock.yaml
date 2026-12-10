@@ -233,6 +233,9 @@ importers:
       '@tiptap/starter-kit':
         specifier: ^3.35.2
         version: 3.35.2
+      '@varlock/cloudflare-integration':
+        specifier: ^1.6.5
+        version: 1.6.5(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15)(typescript@7.0.2))(varlock@1.26.0)(wrangler@4.173.0(@types/node@26.6.12)(vitest@5.1.2))
       '@yaboywf/font-subsetter':
         specifier: ^1.2.1
         version: 1.2.1(@solidjs/web@2.0.5(solid-js@2.0.5))(@stylexjs/stylex@0.19.2)(react@19.3.1)(solid-js@2.0.5)
@@ -2693,6 +2696,23 @@ packages:
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [win32]
+
+  '@varlock/cloudflare-integration@1.6.5':
+    resolution: {integrity: sha512-4XBgFJLRiWRnXrjzjLD3j1lRHCxedmxPUPuqeb17C6ZmMnHXFbS/oRwxh9Gmxh9393KC8vzWuzipNWmJWVyEpw==}
+    engines: {node: '>=22'}
+    hasBin: true
+    peerDependencies:
+      '@cloudflare/vite-plugin': '>=1'
+      varlock: ^1.26.0
+      vite: '>=5'
+      wrangler: '>=3'
+    peerDependenciesMeta:
+      '@cloudflare/vite-plugin':
+        optional: true
+      vite:
+        optional: true
+      wrangler:
+        optional: true
 
   '@varlock/native-helper-darwin@1.24.1':
     resolution: {integrity: sha512-0Xuil7/3Zbv8ZoC0QsUIbQY0oO5LqBggAqq+6ElC9rzQT0yevpTCxhoQYkCRiFlOvaWBegu99wBYTOc4kyDf+Q==}
@@ -6955,6 +6975,13 @@ snapshots:
 
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
+
+  '@varlock/cloudflare-integration@1.6.5(@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15)(typescript@7.0.2))(varlock@1.26.0)(wrangler@4.173.0(@types/node@26.6.12)(vitest@5.1.2))':
+    dependencies:
+      varlock: 1.26.0
+    optionalDependencies:
+      vite: '@voidzero-dev/vite-plus-core@8.4.2000(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(tsx@4.23.15)(typescript@7.0.2)'
+      wrangler: 4.173.0(@types/node@26.6.12)(vitest@5.1.2)
 
   '@varlock/native-helper-darwin@1.24.1':
     optional: true
