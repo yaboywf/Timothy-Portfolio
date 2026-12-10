@@ -1,0 +1,27 @@
+@layer components {
+    .blur_segment {
+        opacity: 0;
+        filter: blur(10px);
+        transform: translateY(40px);
+
+        transition:
+            opacity 0.6s ease,
+            filter 0.6s ease,
+            transform 0.6s ease;
+    }
+
+    .visible .blur_segment {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .blur_segment {
+            opacity: 1;
+            filter: none;
+            transform: none;
+            transition: none;
+        }
+    }
+}
